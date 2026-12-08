@@ -1,0 +1,42 @@
+{
+  "abishekvashok__cmatrix.5c082c6": {
+    "image": "programbench/abishekvashok_1776_cmatrix.5c082c6:moonbit-v1",
+    "base_image": "programbench/abishekvashok_1776_cmatrix.5c082c6:task_cleanroom_v6",
+    "platform": "linux/amd64",
+    "requested_version": "latest",
+    "image_id": "sha256:96f1d17febad7a0492369b9d8a961326b36715d6de5979ccb8244aef90cbc709",
+    "moon_version": "moon 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moon\nmoonc v1.0.0-rc1+3c0520448 (2026-11-26) /opt/moon/bin/moonc\nmoonrun 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moonrun"
+  },
+  "agourlay__zip-password-finder.704700d": {
+    "image": "programbench/agourlay_1776_zip-password-finder.704700d:moonbit-v1",
+    "base_image": "programbench/agourlay_1776_zip-password-finder.704700d:task_cleanroom_v6",
+    "platform": "linux/amd64",
+    "requested_version": "latest",
+    "image_id": "sha256:13919161a32ab4d6167e61ee597b024cd7460b8b11383d84bc805f0a62ef49e6",
+    "moon_version": "moon 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moon\nmoonc v1.0.0-rc1+3c0520448 (2026-11-26) /opt/moon/bin/moonc\nmoonrun 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moonrun"
+  },
+  "ajeetdsouza__zoxide.67ca1bc": {
+    "image": "programbench/ajeetdsouza_1776_zoxide.67ca1bc:moonbit-v1",
+    "base_image": "programbench/ajeetdsouza_1776_zoxide.67ca1bc:task_cleanroom_v6",
+    "platform": "linux/amd64",
+    "requested_version": "latest",
+    "image_id": "sha256:6fff194695dbc288e82658963016242a83d8f35a8606af5f22b6cebb0bd56be5",
+    "moon_version": "moon 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moon\nmoonc v1.0.0-rc1+3c0520448 (2026-11-26) /opt/moon/bin/moonc\nmoonrun 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moonrun"
+  },
+  "alecthomas__chroma.8d04def": {
+    "image": "programbench/alecthomas_1776_chroma.8d04def:moonbit-v1",
+    "base_image": "programbench/alecthomas_1776_chroma.8d04def:task_cleanroom_v6",
+    "platform": "linux/amd64",
+    "requested_version": "latest",
+    "image_id": "sha256:db728bbd99292b98b78831bccb4e77761a56f90c72ed221ffc037f043f448d51",
+    "moon_version": "moon 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moon\nmoonc v1.0.0-rc1+3c0520448 (2026-11-26) /opt/moon/bin/moonc\nmoonrun 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moonrun"
+  },
+  "alexpovel__srgn.89f943b": {
+    "image": "programbench/alexpovel_1776_srgn.89f943b:moonbit-v1",
+    "base_image": "programbench/alexpovel_1776_srgn.89f943b:task_cleanroom_v6",
+    "platform": "linux/amd64",
+    "requested_version": "latest",
+    "image_id": "sha256:8ab39f34f9b3dc97cdba88ab26ca6b25387d66e6c60369ba5aa2f52407909a9e",
+    "moon_version": "moon 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moon\nmoonc v1.0.0-rc1+3c0520448 (2026-11-26) /opt/moon/bin/moonc\nmoonrun 0.1.20261126 (ccd306a 2026-11-26) /opt/moon/bin/moonrun"
+  }
+}
